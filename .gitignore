@@ -1,0 +1,45 @@
+# ── Environnements Python ─────────────────────────────────────────────────────
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+agents/config.py
+__pycache__/
+
+# ── Mémoire & données personnelles ───────────────────────────────────────────
+memory.json
+ares.bat
+
+# ── Monitor / Athéna (données locales générées automatiquement) ──────────────
+monitor_baseline.json
+monitor_alert.json
+monitor_log.txt
+athena_baseline.json
+athena_log.txt
+
+# ── Héphaïstos (workspace de code généré) ────────────────────────────────────
+hephaistos_workspace/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+.env
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & temporaires ────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
